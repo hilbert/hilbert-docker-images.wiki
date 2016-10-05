@@ -1,11 +1,15 @@
-Welcome to the dockapp wiki!
+Welcome to the `Hilbert::Docker-Images` wiki!
 
-## Getting Started:
+[Recent documentation is in README.md](https://github.com/hilbert/hilbert-docker-images/blob/devel/README.md)
 
-* Get a clean repository: `git clone https://github.com/malex984/dockapp.git`
-* Choose necessary images according to the main readme (e.g. `demo`, `kivy`, `kiosk`, `chrome`, `iceweasel`)
+**Sorry the following is a bit outdated**
+
+## Getting Started with individual image development using `Hilbert::Docker-Images`:
+
+* Get a clean repository: `git clone https://github.com/hilbert/hilbert-docker-images.git`
+* Choose necessary images according to the main readme (e.g. `kivy`, `kiosk`, `chrome`, `iceweasel`)
 * for each of them do: 
-* `cd` into corresponding sub-directory of your checkout and run `make pull` (in case of custom changes use `make build` after pulling _parent_ image)
+* `cd` into corresponding image-sub-directory of your checkout and run `make pull` (in case of custom changes use `make build` after pulling _parent_ image)
 
 ## Howto Run/Test images:
 
@@ -48,29 +52,7 @@ Currently _customization_ creates `/tmp/OGL.tgz` with some pre-configuration and
 
 **Note**: it will be assumes that you have already set all necessary settings beforehand
 
-### Run `runme.sh` 
-
-One can get it as follows: 
-```
-wget -q -nc -c -O settings https://raw.githubusercontent.com/malex984/dockapp/master/main/settings
-wget -q -nc -c -O runme.sh https://raw.githubusercontent.com/malex984/dockapp/master/runme.sh
-```
-
-**Note**: `settings` has to be located alongside with `runme.sh`
-
-Running `runme.sh` will result in pulling and running only necessary images while seeing all
-technical details with an option to change current environment settings from main menu. 
-
-Customization procedure is performed via choosing `LIBGL_CUSTOMIZATION`.
-Current environment settings can be changed after choosing `CHANGE_SETTINGS`.
-One can open bash shell in the `:main` with `Bash_in_MainGlueApp`
-
-**TODO**: list of services, settings and dependencies
-
-After starting all the necessary services, customization and configuration one can choose `DEMO` to go on with a presentation.
-
-
 
 ## Docker problem with PTMX:
 
-Please either start :ptmx service with a wrokaround or follow https://github.com/malex984/dockapp#x11-would-not-create-a-new-terminal-with-the-following-error-message
+Please either start :ptmx service with a wrokaround or follow https://github.com/hilbert/hilbert-docker-images#x11-would-not-create-a-new-terminal-with-the-following-error-message
